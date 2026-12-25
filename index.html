@@ -1,0 +1,782 @@
+  <!DOCTYPE html>
+  <html lang="pt-BR">
+  <head>
+      <meta charset="utf-8"/>
+      <meta content="width=device-width,initial-scale=1" name="viewport"/>
+      <meta content="#080b12" name="theme-color"/>
+      <meta content="Arthur Bertolo &mdash; desenvolvedor em forma&ccedil;&atilde;o, criando experi&ecirc;ncias digitais e aplica&ccedil;&otilde;es web." name="description"/>
+      <title>
+        Arthur Bertolo | Portf&oacute;lio de Desenvolvedor
+      </title>
+      <link href="https://fonts.googleapis.com" rel="preconnect"/>
+      <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+      <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+      <link href="css/style.css" rel="stylesheet"/>
+      <!-- Estilos separados para facilitar manutenção visual. -->
+  </head>
+  <body>
+      <div id="barra-progresso"></div>
+
+      <div id="brilho-cursor"></div>
+
+      <header id="cabecalho">
+        <nav class="conteiner">
+          
+          <a class="marca-pessoal" href="#inicio">
+            ARTHUR
+            <b>
+              .
+            </b>
+          </a>
+          
+          <div class="links-navegacao" id="links-navegacao">
+            <a href="#sobre">
+              Sobre
+            </a>
+
+            <a href="#tecnologias">
+              Tecnologias
+            </a>
+            
+            <a href="#como-trabalho">
+              Como trabalho
+            </a>
+          
+            <a href="#projetos">
+              Projetos
+            </a>
+          
+            <a href="#jornada">
+              Jornada
+            </a>
+          
+            <a class="link-destaque" href="#contato">
+              Vamos conversar &nearrow;
+            </a>
+          </div>
+          
+          <button aria-controls="links-navegacao" aria-expanded="false" aria-label="Abrir menu de navega&ccedil;&atilde;o" class="botao-menu" id="botao-menu" type="button">
+            ☰
+          </button>
+
+        </nav>
+      </header>
+      
+      <main>
+      <!-- Apresentação inicial: resumo profissional e cartão visual de perfil. -->
+      <section class="apresentacao conteiner" id="inicio">
+        <div class="texto-apresentacao">
+          <div class="disponibilidade">
+            <i class="indicador-pulsante">
+            </i>
+            Desenvolvedor em forma&ccedil;&atilde;o &middot; Rio Grande do Sul
+          </div>
+          <h1>
+            Ol&aacute;, eu sou
+            <br/>
+            <span class="texto-contornado">
+              Arthur
+            </span>
+            <span class="texto-dourado">
+              Bertolo.
+            </span>
+          </h1>
+          <p class="resumo-apresentacao">
+            Tenho 17 anos e estou construindo minha trajet&oacute;ria na tecnologia. Gosto de transformar ideias em
+            <strong>
+              experi&ecirc;ncias digitais
+            </strong>
+            e desenvolver solu&ccedil;&otilde;es que fazem sentido no mundo real. Meu pr&oacute;ximo grande passo &eacute; me consolidar como
+            <strong>
+              Desenvolvedor Full-Stack
+            </strong>
+            , com foco especial em back-end.
+          </p>
+          <div class="grupo-acoes">
+            <a class="botao principal" href="#projetos">
+              Conhe&ccedil;a meus projetos
+              <span class="seta">
+                &nearrow;
+              </span>
+            </a>
+            <a class="botao" href="https://github.com/ArthurPutrique" rel="noopener noreferrer" target="_blank">
+              GitHub
+              <span class="seta">
+                &nearrow;
+              </span>
+            </a>
+          </div>
+        </div>
+        <div aria-label="Cart&atilde;o animado de apresenta&ccedil;&atilde;o" class="elemento-visual">
+          <div class="orbita terceira">
+          </div>
+          <div class="orbita">
+          </div>
+          <div class="orbita segunda">
+          </div>
+          <div class="cartao-perfil">
+            <div class="topo-cartao">
+              <span>
+                PROFILE / 001
+              </span>
+              <span>
+                ● ONLINE
+              </span>
+            </div>
+            <div class="avatar-perfil">
+              AB
+            </div>
+            <h3>
+              Arthur Bertolo
+            </h3>
+            <p>
+              Desenvolvedor Full-Stack em forma&ccedil;&atilde;o
+            </p>
+            <div class="bloco-codigo">
+              <div>
+                <span class="comentario-codigo">
+                  // building the next thing
+                </span>
+              </div>
+              <div>
+                <span class="palavra-chave">
+                  const
+                </span>
+                focus =
+                <span class="texto-codigo">
+                  "Back-end"
+                </span>
+                ;
+              </div>
+              <div>
+                <span class="palavra-chave">
+                  const
+                </span>
+                mindset =
+                <span class="texto-codigo">
+                  "Keep learning"
+                </span>
+                ;
+              </div>
+              <div>
+                <span class="palavra-chave">
+                  const
+                </span>
+                location =
+                <span class="texto-codigo">
+                  "Brazil 🇧🇷"
+                </span>
+                ;
+              </div>
+            </div>
+            <div class="rodape-cartao">
+              <span>
+                CREATIVITY &times; LOGIC
+              </span>
+              <span>
+                2026 &mdash; NOW
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class="indicacao-rolagem">
+          <span>
+          </span>
+          Role para explorar
+        </div>
+      </section>
+      <!-- Apresentação pessoal, trajetória, interesses e informações rápidas. -->
+      <section id="sobre">
+        <div class="conteiner">
+          <div class="cabecalho-secao animar-entrada">
+            <div>
+              <div class="texto-mono">
+                01 / Quem sou
+              </div>
+              <h2 class="titulo-secao">
+                Tecnologia, disciplina
+                <br/>
+                e vontade de evoluir.
+              </h2>
+            </div>
+            <p class="descricao-secao">
+              N&atilde;o quero apenas aprender a escrever c&oacute;digo. Quero entender problemas, pensar em solu&ccedil;&otilde;es e construir produtos que tenham utilidade de verdade.
+            </p>
+          </div>
+          <div class="grade-sobre">
+            <div class="painel texto-sobre animar-entrada">
+              <p>
+                Meu nome &eacute;
+                <strong>
+                  Arthur Bertolo
+                </strong>
+                , sou estudante e desenvolvedor em forma&ccedil;&atilde;o, de
+                <strong>
+                  Gua&iacute;ba, no Rio Grande do Sul
+                </strong>
+                . Minha rela&ccedil;&atilde;o com tecnologia come&ccedil;ou pela curiosidade de entender como sites, sistemas e aplicativos funcionam por tr&aacute;s da tela. Com o tempo, essa curiosidade virou um objetivo profissional: trabalhar com desenvolvimento de software e me tornar um desenvolvedor Full-Stack.
+              </p>
+              <p>
+                Tenho dedicado meus estudos &agrave; programa&ccedil;&atilde;o, passando por
+                <strong>
+                  HTML, CSS, JavaScript, Java e Python
+                </strong>
+                , al&eacute;m de ferramentas e conceitos que fazem parte do desenvolvimento moderno. Gosto especialmente de entender a l&oacute;gica por tr&aacute;s das aplica&ccedil;&otilde;es, organizar dados e pensar em como cada parte de um sistema se conecta. Por isso, o back-end &eacute; uma &aacute;rea que desperta bastante meu interesse.
+              </p>
+              <p>
+                Tamb&eacute;m acredito que a tecnologia se aprende colocando a m&atilde;o na massa. Em vez de ficar somente na teoria, procuro transformar o que estudo em projetos: sistemas de gest&atilde;o, p&aacute;ginas para neg&oacute;cios e pequenos programas que me desafiam a pesquisar, testar, corrigir e melhorar. Projetos como a
+                <strong>
+                  ThomasTurbano Mec&acirc;nica
+                </strong>
+                representam justamente essa vontade de resolver necessidades reais com software.
+              </p>
+              <p>
+                Fora do c&oacute;digo, o esporte tamb&eacute;m faz parte da minha hist&oacute;ria. Pratico
+                <strong>
+                  Taekwondo desde crian&ccedil;a
+                </strong>
+                e j&aacute; participei de competi&ccedil;&otilde;es em n&iacute;vel estadual, nacional e internacional. A rotina de treinos e competi&ccedil;&otilde;es me ensinou sobre disciplina, persist&ecirc;ncia, prepara&ccedil;&atilde;o e responsabilidade &mdash; qualidades que procuro levar tamb&eacute;m para os estudos e para cada projeto.
+              </p>
+              <p>
+                N&atilde;o me apresento como algu&eacute;m que j&aacute; sabe tudo. Estou construindo minha base, reconhecendo o que ainda preciso aprender e buscando evoluir com consist&ecirc;ncia. Quero crescer junto com a tecnologia, participar de projetos cada vez mais completos e, principalmente, ser algu&eacute;m que entrega solu&ccedil;&otilde;es com cuidado e prop&oacute;sito.
+              </p>
+            </div>
+            <div class="cartoes-sobre animar-entrada atraso-um">
+              <article class="cartao-sobre">
+                <img alt="Imagem ilustrativa de um atleta praticando Taekwondo." decoding="async" loading="lazy" src="assets/imagens/sobre-taekwondo.jpg"/>
+                <div class="conteudo-cartao-sobre">
+                  <h3>
+                    Taekwondo
+                  </h3>
+                  <p>
+                    Disciplina, persist&ecirc;ncia e prepara&ccedil;&atilde;o fazem parte da minha trajet&oacute;ria desde a inf&acirc;ncia.
+                  </p>
+                </div>
+              </article>
+              <article class="cartao-sobre">
+                <img alt="Imagem ilustrativa de um ambiente de programa&ccedil;&atilde;o com c&oacute;digo na tela." decoding="async" loading="lazy" src="assets/imagens/sobre-programacao.jpg"/>
+                <div class="conteudo-cartao-sobre">
+                  <h3>
+                    Programa&ccedil;&atilde;o
+                  </h3>
+                  <p>
+                    Estudo desenvolvimento web e linguagens como JavaScript, Java e Python.
+                  </p>
+                </div>
+              </article>
+              <article class="cartao-sobre">
+                <img alt="Imagem ilustrativa de um ambiente de oficina mec&acirc;nica e sistema de gest&atilde;o." decoding="async" loading="lazy" src="assets/imagens/projeto-thomasturbano.jpg"/>
+                <div class="conteudo-cartao-sobre">
+                  <h3>
+                    Projetos pr&aacute;ticos
+                  </h3>
+                  <p>
+                    Transformo estudos em aplica&ccedil;&otilde;es e solu&ccedil;&otilde;es que simulam necessidades reais.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Tecnologias e ferramentas estudadas ou utilizadas nos projetos. -->
+      <section id="tecnologias">
+        <div class="conteiner">
+          <div class="cabecalho-secao animar-entrada">
+            <div>
+              <div class="texto-mono">
+                02 / Meu arsenal
+              </div>
+              <h2 class="titulo-secao">
+                Tecnologias &amp; ferramentas.
+              </h2>
+            </div>
+            <p class="descricao-secao">
+              As ferramentas que venho estudando e utilizando nos meus projetos. Algumas j&aacute; fazem parte da pr&aacute;tica; outras est&atilde;o no meu caminho de aprofundamento.
+            </p>
+          </div>
+          <div class="lista-habilidades">
+            <article class="habilidade animar-entrada">
+              <div class="icone-habilidade">
+                01
+              </div>
+              <h3>
+                Front-end
+              </h3>
+              <div class="lista-etiquetas">
+                <span class="etiqueta">
+                  HTML5
+                </span>
+                <span class="etiqueta">
+                  CSS3
+                </span>
+                <span class="etiqueta">
+                  JavaScript
+                </span>
+                <span class="etiqueta">
+                  React
+                </span>
+                <span class="etiqueta">
+                  Vite
+                </span>
+                <span class="etiqueta">
+                  TypeScript
+                </span>
+              </div>
+              <p>
+                Estrutura, estilo, interatividade e constru&ccedil;&atilde;o de interfaces responsivas.
+              </p>
+            </article>
+            <article class="habilidade animar-entrada atraso-um">
+              <div class="icone-habilidade">
+                02
+              </div>
+              <h3>
+                Back-end &amp; Linguagens
+              </h3>
+              <div class="lista-etiquetas">
+                <span class="etiqueta">
+                  Java
+                </span>
+                <span class="etiqueta">
+                  Python
+                </span>
+                <span class="etiqueta">
+                  Node.js
+                </span>
+                <span class="etiqueta">
+                  Spring
+                </span>
+                <span class="etiqueta">
+                  Maven
+                </span>
+              </div>
+              <p>
+                L&oacute;gica, orienta&ccedil;&atilde;o a objetos e fundamentos para aplica&ccedil;&otilde;es robustas.
+              </p>
+            </article>
+            <article class="habilidade animar-entrada atraso-dois">
+              <div class="icone-habilidade">
+                03
+              </div>
+              <h3>
+                Dados &amp; Workflow
+              </h3>
+              <div class="lista-etiquetas">
+                <span class="etiqueta">
+                  PostgreSQL
+                </span>
+                <span class="etiqueta">
+                  SQL
+                </span>
+                <span class="etiqueta">
+                  JSON
+                </span>
+                <span class="etiqueta">
+                  localStorage
+                </span>
+                <span class="etiqueta">
+                  Git
+                </span>
+                <span class="etiqueta">
+                  GitHub
+                </span>
+                <span class="etiqueta">
+                  VS Code
+                </span>
+              </div>
+              <p>
+                Versionamento, persist&ecirc;ncia de dados e organiza&ccedil;&atilde;o do desenvolvimento.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- Explica o processo de desenvolvimento e o uso responsável de IA. -->
+      <section id="como-trabalho">
+        <div class="conteiner">
+          <div class="cabecalho-secao animar-entrada">
+            <div>
+              <div class="texto-mono">
+                03 / Meu jeito de desenvolver
+              </div>
+              <h2 class="titulo-secao">
+                Eu conduzo.
+                <br/>
+                A IA me auxilia.
+              </h2>
+            </div>
+            <p class="descricao-secao">
+              Uso intelig&ecirc;ncia artificial como ferramenta de apoio no processo de desenvolvimento &mdash; com transpar&ecirc;ncia sobre o que ela faz e, principalmente, sobre o que continua sendo responsabilidade minha.
+            </p>
+          </div>
+          <div class="grade-sobre">
+            <div class="painel texto-sobre animar-entrada">
+              <p>
+                Durante meus estudos e projetos, trabalho com o
+                <strong>
+                  ChatGPT como parceiro de apoio t&eacute;cnico
+                </strong>
+                . Utilizo a ferramenta para discutir ideias, organizar requisitos, estudar conceitos, analisar poss&iacute;veis solu&ccedil;&otilde;es, investigar erros e aprimorar instru&ccedil;&otilde;es de implementa&ccedil;&atilde;o.
+              </p>
+              <p>
+                <strong>
+                  Isso n&atilde;o significa que a IA cria meus projetos sozinha.
+                </strong>
+                Eu defino o que quero construir, explico o problema, escolho as prioridades, avalio as sugest&otilde;es e decido os pr&oacute;ximos passos. A ferramenta n&atilde;o conhece sozinha o contexto do projeto nem toma as decis&otilde;es por mim.
+              </p>
+              <p>
+                O desenvolvimento continua sendo um processo conduzido por mim: estudo o que est&aacute; sendo proposto, acompanho as altera&ccedil;&otilde;es, testo o resultado, identifico o que precisa melhorar e fa&ccedil;o as valida&ccedil;&otilde;es. Quando n&atilde;o entendo alguma parte, uso a conversa para aprender &mdash; n&atilde;o apenas para copiar uma resposta.
+              </p>
+              <p>
+                Vejo a intelig&ecirc;ncia artificial como uma ferramenta de produtividade e aprendizado, assim como a documenta&ccedil;&atilde;o, os f&oacute;runs e as ferramentas de desenvolvimento.
+                <strong>
+                  A responsabilidade pelo projeto, pelas escolhas e pela vers&atilde;o final &eacute; minha.
+                </strong>
+              </p>
+            </div>
+            <div class="painel animar-entrada atraso-um">
+              <div class="texto-mono texto-mono-espacado">
+                Meu processo de trabalho
+              </div>
+              <div class="etapas-processo">
+                <div class="item-processo">
+                  <span class="icone-habilidade numero-processo">
+                    01
+                  </span>
+                  <div>
+                    <b class="titulo-processo">
+                      Eu defino a ideia
+                    </b>
+                    <div class="texto-suave descricao-processo">
+                      Identifico a necessidade, estabele&ccedil;o o objetivo e descrevo o que o projeto precisa fazer.
+                    </div>
+                  </div>
+                </div>
+                <div class="item-processo">
+                  <span class="icone-habilidade numero-processo">
+                    02
+                  </span>
+                  <div>
+                    <b class="titulo-processo">
+                      Uso a IA como apoio
+                    </b>
+                    <div class="texto-suave descricao-processo">
+                      Pe&ccedil;o explica&ccedil;&otilde;es, alternativas, revis&atilde;o de racioc&iacute;nio e ajuda para investigar problemas.
+                    </div>
+                  </div>
+                </div>
+                <div class="item-processo">
+                  <span class="icone-habilidade numero-processo">
+                    03
+                  </span>
+                  <div>
+                    <b class="titulo-processo">
+                      Eu avalio e decido
+                    </b>
+                    <div class="texto-suave descricao-processo">
+                      Analiso as sugest&otilde;es, entendo as mudan&ccedil;as e escolho o que faz sentido para o projeto.
+                    </div>
+                  </div>
+                </div>
+                <div class="item-processo">
+                  <span class="icone-habilidade numero-processo">
+                    04
+                  </span>
+                  <div>
+                    <b class="titulo-processo">
+                      Eu testo e valido
+                    </b>
+                    <div class="texto-suave descricao-processo">
+                      Verifico o funcionamento, corrijo falhas e assumo a responsabilidade pelo resultado entregue.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Portfólio de projetos com filtros por categoria. -->
+      <section id="projetos">
+        <div class="conteiner">
+          <div class="cabecalho-secao animar-entrada">
+            <div>
+              <div class="texto-mono">
+                04 / Coisas que constru&iacute;
+              </div>
+              <h2 class="titulo-secao">
+                Projetos em destaque.
+              </h2>
+            </div>
+            <div class="ferramentas-projetos">
+              <button class="filtro-projeto ativo" data-filtro="todos" type="button">
+                Todos
+              </button>
+              <button class="filtro-projeto" data-filtro="sites" type="button">
+                Web
+              </button>
+              <button class="filtro-projeto" data-filtro="java" type="button">
+                Java
+              </button>
+            </div>
+          </div>
+          <div class="lista-projetos">
+            <article class="cartao-projeto animar-entrada" data-categoria="sites">
+              <div class="imagem-projeto">
+                <img alt="Imagem ilustrativa de um painel de gest&atilde;o em uma oficina mec&acirc;nica." decoding="async" loading="lazy" src="assets/imagens/projeto-thomasturbano.jpg"/>
+              </div>
+              <div class="conteudo-projeto">
+                <div class="topo-projeto">
+                  <span class="categoria-projeto">
+                    Sistema de gest&atilde;o &middot; Web
+                  </span>
+                  <span class="numero-projeto">
+                    01 / 04
+                  </span>
+                </div>
+                <h3>
+                  ThomasTurbano Mec&acirc;nica
+                </h3>
+                <p>
+                  Projeto pessoal que estou desenvolvendo para organizar a rotina de uma oficina mec&acirc;nica. Re&uacute;ne dashboard, ordens de servi&ccedil;o, clientes, ve&iacute;culos, estoque e financeiro. A arquitetura e as funcionalidades s&atilde;o definidas a partir dos requisitos que levanto e vou evoluindo por etapas.
+                </p>
+                <div class="rodape-projeto">
+                  <div class="tecnologias-projeto">
+                    <span class="etiqueta">
+                      HTML
+                    </span>
+                    <span class="etiqueta">
+                      CSS
+                    </span>
+                    <span class="etiqueta">
+                      JavaScript
+                    </span>
+                  </div>
+                  <a class="link-projeto" href="https://github.com/ArthurPutrique?tab=repositories" rel="noopener noreferrer" target="_blank">
+                    Explorar &nearrow;
+                  </a>
+                </div>
+              </div>
+            </article>
+            <article class="cartao-projeto animar-entrada atraso-um" data-categoria="sites">
+              <div class="imagem-projeto">
+                <img alt="Pr&eacute;via visual ilustrativa de um site para est&uacute;dio de unhas." decoding="async" loading="lazy" src="assets/imagens/projeto-gisa-nail-studio.jpg"/>
+              </div>
+              <div class="conteudo-projeto">
+                <div class="topo-projeto">
+                  <span class="categoria-projeto">
+                    Presen&ccedil;a digital &middot; Web
+                  </span>
+                  <span class="numero-projeto">
+                    02 / 04
+                  </span>
+                </div>
+                <h3>
+                  Gisa Putrique Nail Studio
+                </h3>
+                <p>
+                  Projeto voltado &agrave; presen&ccedil;a digital de um neg&oacute;cio real da fam&iacute;lia. A proposta &eacute; apresentar servi&ccedil;os e identidade elemento-visual com uma navega&ccedil;&atilde;o agrad&aacute;vel, praticando estrutura&ccedil;&atilde;o de p&aacute;ginas, estilos e interatividade.
+                </p>
+                <div class="rodape-projeto">
+                  <div class="tecnologias-projeto">
+                    <span class="etiqueta">
+                      HTML
+                    </span>
+                    <span class="etiqueta">
+                      CSS
+                    </span>
+                    <span class="etiqueta">
+                      JavaScript
+                    </span>
+                  </div>
+                  <a class="link-projeto" href="https://github.com/ArthurPutrique?tab=repositories" rel="noopener noreferrer" target="_blank">
+                    Explorar &nearrow;
+                  </a>
+                </div>
+              </div>
+            </article>
+            <article class="cartao-projeto animar-entrada" data-categoria="java">
+              <div class="imagem-projeto">
+                <img alt="Pr&eacute;via visual ilustrativa de um projeto de estudos em Java." decoding="async" loading="lazy" src="assets/imagens/projeto-estudos-java.jpg"/>
+              </div>
+              <div class="conteudo-projeto">
+                <div class="topo-projeto">
+                  <span class="categoria-projeto">
+                    L&oacute;gica &amp; orienta&ccedil;&atilde;o a objetos
+                  </span>
+                  <span class="numero-projeto">
+                    03 / 04
+                  </span>
+                </div>
+                <h3>
+                  Projetos e estudos em Java
+                </h3>
+                <p>
+                  Pequenas aplica&ccedil;&otilde;es e exerc&iacute;cios para consolidar l&oacute;gica de programa&ccedil;&atilde;o, orienta&ccedil;&atilde;o a objetos e fundamentos da linguagem Java.
+                </p>
+                <div class="rodape-projeto">
+                  <div class="tecnologias-projeto">
+                    <span class="etiqueta">
+                      Java
+                    </span>
+                    <span class="etiqueta">
+                      POO
+                    </span>
+                    <span class="etiqueta">
+                      Maven
+                    </span>
+                  </div>
+                  <a class="link-projeto" href="https://github.com/ArthurPutrique?tab=repositories" rel="noopener noreferrer" target="_blank">
+                    Explorar &nearrow;
+                  </a>
+                </div>
+              </div>
+            </article>
+            <article class="cartao-projeto animar-entrada atraso-um" data-categoria="sites">
+              <div class="imagem-projeto">
+                <img alt="Pr&eacute;via visual ilustrativa de uma interface de portf&oacute;lio web." decoding="async" loading="lazy" src="assets/imagens/projeto-portfolio-web.jpg"/>
+              </div>
+              <div class="conteudo-projeto">
+                <div class="topo-projeto">
+                  <span class="categoria-projeto">
+                    Pr&aacute;tica cont&iacute;nua &middot; Web
+                  </span>
+                  <span class="numero-projeto">
+                    04 / 04
+                  </span>
+                </div>
+                <h3>
+                  Experimentos de desenvolvimento
+                </h3>
+                <p>
+                  Projetos e estudos de front-end para praticar JavaScript, componentes, responsividade e ferramentas do ecossistema moderno.
+                </p>
+                <div class="rodape-projeto">
+                  <div class="tecnologias-projeto">
+                    <span class="etiqueta">
+                      JavaScript
+                    </span>
+                    <span class="etiqueta">
+                      React
+                    </span>
+                    <span class="etiqueta">
+                      Vite
+                    </span>
+                  </div>
+                  <a class="link-projeto" href="https://github.com/ArthurPutrique?tab=repositories" rel="noopener noreferrer" target="_blank">
+                    Explorar &nearrow;
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- Etapas e objetivos de evolução profissional. -->
+      <section id="jornada">
+        <div class="conteiner">
+          <div class="cabecalho-secao animar-entrada">
+            <div>
+              <div class="texto-mono">
+                05 / Pr&oacute;ximos passos
+              </div>
+              <h2 class="titulo-secao">
+                Em constante evolu&ccedil;&atilde;o.
+              </h2>
+            </div>
+            <p class="descricao-secao">
+              Minha carreira est&aacute; sendo constru&iacute;da etapa por etapa. O foco &eacute; aprender com profundidade e transformar conhecimento em projetos cada vez melhores.
+            </p>
+          </div>
+          <div class="linha-do-tempo">
+            <article class="etapa-jornada animar-entrada" data-n="01">
+              <small>
+                BASE
+              </small>
+              <h3>
+                Fundamentos bem feitos
+              </h3>
+              <p>
+                Fortalecer l&oacute;gica, Java, JavaScript, orienta&ccedil;&atilde;o a objetos, HTML e CSS.
+              </p>
+            </article>
+            <article class="etapa-jornada animar-entrada atraso-um" data-n="02">
+              <small>
+                PR&Aacute;TICA
+              </small>
+              <h3>
+                Projetos cada vez melhores
+              </h3>
+              <p>
+                Construir aplica&ccedil;&otilde;es completas, melhorar arquitetura, organiza&ccedil;&atilde;o e experi&ecirc;ncia do usu&aacute;rio.
+              </p>
+            </article>
+            <article class="etapa-jornada animar-entrada atraso-dois" data-n="03">
+              <small>
+                OBJETIVO
+              </small>
+              <h3>
+                Full-Stack Developer
+              </h3>
+              <p>
+                Aprofundar APIs, bancos de dados, back-end e integra&ccedil;&atilde;o com interfaces modernas.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- Área final com formas de contato e links externos. -->
+      <section id="contato">
+        <div class="conteiner">
+          <div class="contato animar-entrada">
+            <div>
+              <div class="texto-mono">
+                06 / Contato
+              </div>
+              <h2>
+                Vamos criar algo
+                <br/>
+                que fa&ccedil;a a diferen&ccedil;a.
+              </h2>
+              <p>
+                Estou aberto a trocar ideias, receber feedbacks, colaborar em projetos e conhecer oportunidades para crescer na &aacute;rea de tecnologia.
+              </p>
+            </div>
+            <div class="acoes-contato">
+              <a class="botao principal" href="https://github.com/ArthurPutrique" rel="noopener noreferrer" target="_blank">
+                Meu GitHub
+                <span class="seta">
+                  &nearrow;
+                </span>
+              </a>
+              <a class="botao" href="https://www.linkedin.com/" rel="noopener noreferrer" target="_blank">
+                LinkedIn
+                <span class="seta">
+                  &nearrow;
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="conteiner conteudo-rodape">
+        <span>
+          &copy;
+          <span id="ano-atual">
+          </span>
+          ARTHUR BERTOLO &mdash; DESENVOLVIDO COM INTEN&Ccedil;&Atilde;O.
+        </span>
+        <span>
+          GUA&Iacute;BA &middot; RIO GRANDE DO SUL &middot; BRASIL
+        </span>
+      </div>
+    </footer>
+    <!-- Imagens ilustrativas do portfólio ficam em assets/imagens e podem ser substituídas por capturas reais dos projetos. -->
+    <script src="js/script.js">
+    </script>
+    <!-- Comportamentos e interações ficam centralizados no arquivo js/script.js. -->
+</body>
+</html>
